@@ -1,0 +1,77 @@
+cleaning_audit 
+                           check  count
+                       Raw rows   1206
+       Exact duplicates removed      6
+  Work mode values standardized      9
+Missing sources labeled Unknown     15
+       Missing replies retained    234
+                     Clean rows   1200 
+
+source_performance 
+   source  applications  successes  rate_per_100
+referral           121         13     10.743802
+   email           160         13      8.125000
+  search           439         25      5.694761
+ college           208          7      3.365385
+  social           257          6      2.334630
+ Unknown            15          0      0.000000 
+
+source_by_role 
+ role_category   source  applications  successes  rate_per_100
+         Data  Unknown             5          0      0.000000
+         Data  college            34          0      0.000000
+         Data    email            33          1      3.030303
+         Data referral            21          1      4.761905
+         Data   search            81          6      7.407407
+         Data   social            45          2      4.444444
+       Design  college            30          2      6.666667
+       Design    email            27          2      7.407407
+       Design referral            13          3     23.076923
+       Design   search            47          5     10.638298
+       Design   social            32          1      3.125000
+      Finance  Unknown             3          0      0.000000
+      Finance  college            20          0      0.000000
+      Finance    email            11          0      0.000000
+      Finance referral             8          0      0.000000
+      Finance   search            34          1      2.941176
+      Finance   social            27          0      0.000000
+    Marketing  Unknown             1          0      0.000000
+    Marketing  college            36          2      5.555556
+    Marketing    email            26          4     15.384615
+    Marketing referral            18          4     22.222222
+    Marketing   search            79          3      3.797468
+    Marketing   social            49          2      4.081633
+   Operations  Unknown             2          0      0.000000
+   Operations  college            15          3     20.000000
+   Operations    email            19          1      5.263158
+   Operations referral            18          2     11.111111
+   Operations   search            52          3      5.769231
+   Operations   social            33          0      0.000000
+     Software  Unknown             4          0      0.000000
+     Software  college            73          0      0.000000
+     Software    email            44          5     11.363636
+     Software referral            43          3      6.976744
+     Software   search           146          7      4.794521
+     Software   social            71          1      1.408451 
+
+role_winners 
+ role_category   source  applications  successes  rate_per_100
+         Data   search            81          6      7.407407
+       Design referral            13          3     23.076923
+      Finance   search            34          1      2.941176
+    Marketing referral            18          4     22.222222
+   Operations  college            15          3     20.000000
+     Software    email            44          5     11.363636 
+
+completion_shortlisting 
+ completion  applications  successes  rate_per_100
+  Complete           403        195     48.387097
+Incomplete           797         74      9.284818 
+
+reply_by_pay 
+    pay  applications  replies  mean_days  median_days  no_reply  no_reply_pct
+  Paid           734      638   3.221003          3.0        96     13.079019
+Unpaid           466      328   7.625000          7.0       138     29.613734 
+
+95% CI for shortlist difference (pp): [np.float64(33.78), np.float64(44.3)]
+95% CI for unpaid minus paid no-reply difference (pp): [np.float64(11.78), np.float64(21.39)]
