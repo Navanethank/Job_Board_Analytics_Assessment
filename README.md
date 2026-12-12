@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Job Board Application Analytics
 Anonymous interview work sample | July–September 2026
 
@@ -24,3 +25,6 @@ The script reads the original synthetic CSV in `data/` and regenerates all CSV t
 
 ## Tool disclosure
 ChatGPT generated the Python analysis, report, chart and draft management note from the supplied synthetic CSV. The script was executed and outputs checked against the dataset in the assistant environment. No applicant-authored modifications are claimed. Before submission, review the code, reproduce the outputs and document any changes you personally make.
+=======
+# Job_Board_Analytics_Assessment
+>>>>>>> 79c38104e2c061ef66b6e040e34abc232e3ba809
